@@ -11,7 +11,7 @@ AlışNotu, alışveriş kayıtlarını, faturaları ve iade/garanti tarihlerini
 
 Microsoft Store bağlantısı, uygulama yayımlandığında eklenecek.
 
-[HamageSoft](https://hamagesoft.com/) · [Destek ve iletişim](https://hamagesoft.com/support/)
+[AlışNotu ürün sayfası](https://hamagesoft.com/products/alisnotu/) · [Gizlilik](https://hamagesoft.com/privacy/alisnotu/) · [Destek ve iletişim](https://hamagesoft.com/support/)
 
 ## English
 
@@ -24,4 +24,4 @@ AlışNotu is a Windows app for keeping purchases, receipts, and return and warr
 
 The Microsoft Store link will be added when the listing is live.
 
-[HamageSoft](https://hamagesoft.com/en/) · [Support and contact](https://hamagesoft.com/en/support/)
+[AlışNotu product page](https://hamagesoft.com/en/products/alisnotu/) · [Privacy](https://hamagesoft.com/en/privacy/alisnotu/) · [Support and contact](https://hamagesoft.com/en/support/)
