@@ -9,7 +9,7 @@ AlışNotu, alışveriş kayıtlarını, faturaları ve iade/garanti tarihlerini
 - İsteğe bağlı Windows hatırlatmaları kullan. Son tarihleri ayrıca kontrol et; bildirimler garanti değildir.
 - Kayıt listesini CSV olarak içe veya dışa aktar. Excel'de CSV açılabilir; XLSX ve fatura ekleri aktarılmaz.
 
-Microsoft Store bağlantısı, uygulama yayımlandığında eklenecek.
+**[Microsoft Store’dan ücretsiz yükle](https://apps.microsoft.com/detail/9N2B1RXT5RXB)** · Windows 11 x64
 
 [AlışNotu ürün sayfası](https://hamagesoft.com/products/alisnotu/) · [Gizlilik](https://hamagesoft.com/privacy/alisnotu/) · [Destek ve iletişim](https://hamagesoft.com/support/)
 
@@ -22,6 +22,6 @@ AlışNotu is a Windows app for keeping purchases, receipts, and return and warr
 - Enable optional Windows reminders. Check actual deadlines yourself; notifications are not guaranteed.
 - Import or export your record list as CSV. Excel can open CSV; XLSX and receipt attachments are not included.
 
-The Microsoft Store link will be added when the listing is live.
+**[Get it free from Microsoft Store](https://apps.microsoft.com/detail/9N2B1RXT5RXB)** · Windows 11 x64
 
 [AlışNotu product page](https://hamagesoft.com/en/products/alisnotu/) · [Privacy](https://hamagesoft.com/en/privacy/alisnotu/) · [Support and contact](https://hamagesoft.com/en/support/)
